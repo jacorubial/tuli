@@ -130,6 +130,91 @@ export const CREDITOS = {
   "lic": "CC0",
   "url": "https://wordpress.org/photos/photo/519685c7ef/"
  },
+ "curry-garbanzos": {
+  "autor": "Comunidad de public-domain-recipes",
+  "lic": "Dominio público",
+  "url": "https://github.com/ronaldl29/public-domain-recipes"
+ },
+ "chili-porotos": {
+  "autor": "Thriving Vegetarian",
+  "lic": "CC BY 2.0",
+  "url": "https://commons.wikimedia.org/wiki/File:Spicy_Veggie_Chili.jpg"
+ },
+ "bowl-quinoa": {
+  "autor": "Ella Olsson  from Stockholm, Sweden",
+  "lic": "CC BY 2.0",
+  "url": "https://commons.wikimedia.org/wiki/File:Lemon_ginger_vegetable_quinoa_(31138224017).jpg"
+ },
+ "croquetas-atun": {
+  "autor": "Jonathan Pincas from Leon, Spain",
+  "lic": "CC BY 2.0",
+  "url": "https://commons.wikimedia.org/wiki/File:Croquetas_Caseras_(7068664101).jpg"
+ },
+ "ensalada-rusa": {
+  "autor": "Carlosdisogra",
+  "lic": "CC BY-SA 4.0",
+  "url": "https://commons.wikimedia.org/wiki/File:Ensalada_rusa_argentina.JPG"
+ },
+ "pollo-mostaza": {
+  "autor": "9239930",
+  "lic": "CC0",
+  "url": "https://wordpress.org/photos/photo/6596ac29b8/"
+ },
+ "garbanzos-espinaca": {
+  "autor": "mehrazmorshed",
+  "lic": "CC0",
+  "url": "https://wordpress.org/photos/photo/88963985ec/"
+ },
+ "carne-olla": {
+  "autor": "Comunidad de public-domain-recipes",
+  "lic": "Dominio público",
+  "url": "https://github.com/ronaldl29/public-domain-recipes"
+ },
+ "verduras-horno": {
+  "autor": "skoenig",
+  "lic": "Dominio público",
+  "url": "https://github.com/skoenig/kochbuch"
+ },
+ "milanesas-horno": {
+  "autor": "Federico L.",
+  "lic": "CC BY-SA 3.0",
+  "url": "https://commons.wikimedia.org/wiki/File:Chicken_milanesa_of_Argentina.jpg"
+ },
+ "hummus-casero": {
+  "autor": "Comunidad de public-domain-recipes",
+  "lic": "Dominio público",
+  "url": "https://github.com/ronaldl29/public-domain-recipes"
+ },
+ "faina": {
+  "autor": "Lemone",
+  "lic": "CC BY-SA 4.0",
+  "url": "https://commons.wikimedia.org/wiki/File:Farinata_con_cipollotti.jpg"
+ },
+ "morrones-rellenos": {
+  "autor": "Tetiana Stepanets",
+  "lic": "CC BY-SA 4.0",
+  "url": "https://commons.wikimedia.org/wiki/File:Stuffed_peppers_in_tomato_sauce_-_December_2026.jpg"
+ },
+ "ensalada-atun": {
+  "autor": "Sentimentalna",
+  "lic": "CC BY-SA 4.0",
+  "url": "https://commons.wikimedia.org/wiki/File:%D0%A1%D0%B0%D0%BB%D0%B0%D1%82%D0%B0_%D1%81%D0%BE_%D1%82%D1%83%D0%BD%D0%B0.jpg"
+ },
+ "tomates-rellenos": {
+  "autor": "Véronique PAGNIER",
+  "lic": "CC BY-SA 3.0",
+  "url": "https://commons.wikimedia.org/wiki/File:Tomates_farcies.jpg"
+ },
+ "rueda-verduras": {
+  "autor": "Jack145945",
+  "lic": "CC0",
+  "url": "https://commons.wikimedia.org/wiki/File:Ratatouille_home_cooked.jpg"
+ },
+ "guacamole": {
+  "autor": "Kagor",
+  "lic": "CC BY-SA 3.0",
+  "url": "https://commons.wikimedia.org/wiki/File:Guacamole_005.jpg"
+ },
  "brownies": {
   "autor": "Ɱ",
   "lic": "CC BY-SA 3.0",
@@ -179,5 +264,30 @@ export const CREDITOS = {
   "autor": "Daniela Eftimova",
   "lic": "CC BY-SA 4.0",
   "url": "https://commons.wikimedia.org/wiki/File:%D0%A7%D0%B8%D0%B0_%D0%BF%D1%83%D0%B4%D0%B8%D0%BD%D0%B3_%D1%81%D0%BE_%D0%BE%D0%B2%D0%BE%D1%88%D1%98%D0%B5.jpg"
+ },
+ "trufas-avena": {
+  "autor": "Stefan w~commonswiki",
+  "lic": "CC BY 2.5",
+  "url": "https://commons.wikimedia.org/wiki/File:Chokladbollar.jpg"
+ },
+ "avena-nocturna": {
+  "autor": "anariel-design",
+  "lic": "CC0",
+  "url": "https://wordpress.org/photos/photo/97361d40ac/"
+ },
+ "galletitas-mani": {
+  "autor": "Katrin Gilger",
+  "lic": "CC BY-SA 2.0",
+  "url": "https://commons.wikimedia.org/wiki/File:Peanut_Butter_Cookies_(4000565959).jpg"
+ },
+ "panna-cotta": {
+  "autor": "Wikimedia Commons",
+  "lic": "CC BY-SA 2.0",
+  "url": "https://commons.wikimedia.org/wiki/File:Greek_yoghurt_panna_cotta_in_blackberry_sauce.jpg"
+ },
+ "cocadas": {
+  "autor": "Apuch",
+  "lic": "CC BY-SA 2.0",
+  "url": "https://commons.wikimedia.org/wiki/File:Macaroons_on_a_plate,_April_2010.jpg"
  }
 };

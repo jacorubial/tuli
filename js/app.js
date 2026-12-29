@@ -6,11 +6,11 @@ import { CREDITOS } from './creditos.js';
 
 const NOMBRE = 'Choly';
 const GRUPOS = [
-  ['Verduras', 'zapallito,berenjena,coliflor,zapallo,acelga,espinaca,brócoli,repollo,tomate,cebolla,cebolla de verdeo,zanahoria,morrón,ajo,lechuga,rúcula,palta,perejil,albahaca'],
+  ['Verduras', 'zapallito,berenjena,coliflor,zapallo,acelga,espinaca,brócoli,repollo,tomate,cebolla,cebolla de verdeo,zanahoria,morrón,ajo,lechuga,rúcula,pepino,palta,perejil,albahaca'],
   ['Heladera', 'huevo,leche,yogur,queso cremoso,mozzarella,queso en fetas,queso rallado,queso crema,ricota,crema,manteca'],
   ['Carnes', 'pollo,carne picada,carne'],
   ['Frutas', 'banana,manzana,pera,frutilla,limón,naranja,durazno,arándanos,kiwi'],
-  ['Alacena', 'puré de tomate,avena,lentejas,garbanzos,porotos,arvejas,aceitunas,maicena,polvo de hornear,edulcorante,cacao,canela,vainilla,nueces,semillas,chía,coco rallado'],
+  ['Alacena', 'puré de tomate,atún,choclo,arvejas,lentejas,garbanzos,porotos,aceitunas,avena,quinoa,harina de garbanzo,maicena,soja texturizada,caldo,mostaza,mayonesa,curry,leche de coco,manteca de maní,nueces,semillas,chía,coco rallado,cacao,canela,vainilla,gelatina,edulcorante,polvo de hornear'],
 ].map(([t, l]) => [t, l.split(',')]);
 // Lo que se supone que siempre hay en su cocina.
 const SIEMPRE = new Set(['sal', 'aceite', 'pimienta', 'orégano', 'agua', 'vinagre', 'pimentón', 'comino', 'nuez moscada']);
