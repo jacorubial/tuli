@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="es-AR">
+<head>
+<meta charset="utf-8">
+<title>Tuli</title>
+<meta name="claude:search" content="App de cocina para el celular, con letra grande. Se marca lo que hay en la cocina y propone recetas sin azúcar agregada ni harina de trigo, con fotos y paso a paso. También se puede elegir un antojo, como pizza o helado, y ver una versión parecida. Recetario, recipe finder.">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="description" content="Recetas ricas, sin azúcar agregada ni harina de trigo, con lo que tenés en casa">
+<meta name="theme-color" content="#b3203f">
+<meta name="robots" content="noindex">
+<link rel="manifest" href="manifest.webmanifest">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Tuli">
+<link rel="icon" href="img/icono-192.png">
+<link rel="apple-touch-icon" href="img/icono-180.png">
+<link rel="stylesheet" href="estilo.css">
+</head>
+<body>
+<main id="app"></main>
+<footer><p>Tuli da ideas para cocinar. Lo que te indicó tu médico siempre va primero, sobre todo si tomás medicación para el azúcar.</p><img src="img/by-jaco.webp" width="640" height="290" alt="By Jaco"></footer>
+<nav aria-label="Secciones">
+  <a href="#inicio"><svg viewBox="0 0 24 24"><rect x="5" y="2.500" width="14" height="19" rx="2.500"/><path d="M5 9.500h14M8.500 5.500v1.500M8.500 12.500v3"/></svg>Qué tengo</a>
+  <a href="#recetas"><svg viewBox="0 0 24 24"><path d="M4 10h16v7a3 3 0 01-3 3H7a3 3 0 01-3-3zM2 12h2M20 12h2M8 6.500c0-1.500 1.500-1.500 1.500-3M13.500 6.500c0-1.500 1.500-1.500 1.500-3"/></svg>Recetas</a>
+  <a href="#antojos"><svg viewBox="0 0 24 24"><path d="M12 20C5 15.500 3 12 3 8.700 3 4 9 2.800 12 7c3-4.200 9-3 9 1.700 0 3.300-2 6.800-9 11.300z"/></svg>Antojos</a>
+</nav>
+<dialog id="pasos" aria-labelledby="cual">
+  <div class="arriba"><strong id="cual"></strong><button type="button" id="salir" class="segundo">Salir</button></div>
+  <div class="via"><div id="avance"></div></div>
+  <div class="lectura"><p id="texto" aria-live="polite"></p><p id="cuanto"></p></div>
+  <button type="button" id="leer" class="segundo">Leémelo en voz alta</button>
+  <div class="dos"><button type="button" id="antes" class="segundo">Anterior</button><button type="button" id="sigue" class="principal">Siguiente</button></div>
+</dialog>
+<script type="module" src="js/app.js"></script>
+</body>
+</html>
