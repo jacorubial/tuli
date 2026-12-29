@@ -68,7 +68,6 @@ const vistas = {
     const tramo = (t, x) => (x.length ? `<section><h2>${t}</h2><div class="recetas">${x.map(tarjeta).join('')}</div></section>` : '');
     return `<header class="banda"><h1>Qué podés cocinar</h1><p>Todas sin azúcar agregada y sin harina de trigo.</p></header>
     <div class="cuerpo"><div class="fichas">${TIPOS.map(([k, t]) => `<button type="button" class="ficha" data-tipo="${k}" aria-pressed="${e.tipo === k}">${t}</button>`).join('')}</div>
-      ${e.tengo.length ? '' : '<p class="aviso">Todavía no marcaste nada. <a href="#inicio">Decime qué tenés</a> y te las ordeno.</p>'}
       ${!l.length ? '<p class="aviso">Todavía no guardaste ninguna. Entrá a una receta y tocá «Guardar entre mis preferidas».</p>' : ''}
       ${tramo('Con lo que tenés', ya)}${tramo('Te falta poquito', casi)}${tramo(e.tengo.length ? 'Para otro día' : 'Todas las recetas', resto)}</div>`;
   },
